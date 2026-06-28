@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-title: "Space Grotesk", sans-serif;
+  
+  --color-brand-navy: #1a365d;
+  --color-brand-navy-light: #2c4d7e;
+  --color-brand-navy-dark: #0f1e34;
+  --color-brand-gold: #c5a059;
+  --color-brand-gold-dark: #ab833c;
+  --color-brand-gold-light: #dfc694;
+  --color-brand-bg: #f8f9fa;
+  
+  --color-gold-50: #fefcf3;
+  --color-gold-100: #fbf5df;
+  --color-gold-200: #f5e7b8;
+  --color-gold-300: #dfc694;
+  --color-gold-400: #c5a059;
+  --color-gold-500: #ab833c;
+  --color-gold-600: #8b6522;
+  --color-gold-700: #6d4a13;
+  --color-gold-800: #513308;
+  --color-gold-900: #3a2003;
+  --color-gold-950: #1f0f00;
+}
+
+html {
+  scroll-behavior: smooth;
+}

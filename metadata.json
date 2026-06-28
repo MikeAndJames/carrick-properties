@@ -1,0 +1,6 @@
+{
+  "name": "Carrick Properties",
+  "description": "Premium UK property investments for Vietnamese investors, featuring a fully bilingual interface, curated property catalog, and direct inquiry forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
